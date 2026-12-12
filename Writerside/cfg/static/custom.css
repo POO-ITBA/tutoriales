@@ -422,3 +422,21 @@ body {
     width: 32px;
   }
 }
+
+/* Solo el ejemplo del tema de POO adapta sus colores al modo oscuro. */
+:root.theme-dark .chapter:has(#estilos-de-plantuml) > .plantuml > svg {
+  filter: none;
+}
+
+:root.theme-dark .chapter:has(#estilos-de-plantuml) > .plantuml rect[id]:first-child {
+  fill: var(--poo-surface);
+}
+
+:root.theme-dark .chapter:has(#estilos-de-plantuml) > .plantuml line ~ text {
+  fill: var(--poo-ink);
+}
+
+:root.theme-dark .chapter:has(#estilos-de-plantuml) > .plantuml :is(rect[id], line) {
+  /* PlantUML define los trazos en línea. */
+  stroke: var(--poo-muted) !important;
+}

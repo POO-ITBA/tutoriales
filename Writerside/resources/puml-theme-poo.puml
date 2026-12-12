@@ -1,0 +1,76 @@
+' POO · ITBA | Laboratorio Java 7e851ce · Writerside/v.list · pooPlantUML
+' Usá !theme poo from . después de @startuml con el tema junto al diagrama.
+' exportar.py aplica al SVG el naranja de los genéricos y genera la variante oscura.
+!$pooTexto = "Quattrocento Sans"
+!$pooCodigo = "JetBrains Mono"
+!$pooTinta = "#171512"
+!$pooAmarillo = "#FFCD00"
+!$pooNaranja = "#F6921D"
+!$pooMarfil = "#FFFAEB"
+
+skinparam backgroundColor transparent
+skinparam shadowing false
+skinparam roundCorner 6
+skinparam defaultFontName $pooTexto
+skinparam defaultFontColor $pooTinta
+skinparam arrowColor $pooTinta
+skinparam arrowFontColor $pooTinta
+skinparam arrowThickness 2
+skinparam noteBackgroundColor $pooMarfil
+skinparam noteBorderColor $pooNaranja
+skinparam noteBorderThickness 2
+skinparam arrowFontName $pooTexto
+skinparam class {
+  BackgroundColor #FFFFFF
+  HeaderBackgroundColor $pooAmarillo
+  BorderColor $pooTinta
+  BorderThickness 2
+  FontName $pooCodigo
+  FontStyle bold
+  AttributeFontName $pooCodigo
+  StereotypeFontName $pooCodigo
+  StereotypeFontStyle bold
+}
+hide stereotype
+
+' Extensiones para los ejemplos de objetos, secuencias, estados y actividades.
+skinparam object {
+  BackgroundColor $pooMarfil
+  BorderColor $pooTinta
+  BorderThickness 2
+  FontName $pooCodigo
+  FontStyle bold
+  AttributeFontName $pooCodigo
+}
+skinparam sequence {
+  ParticipantBackgroundColor $pooAmarillo
+  ParticipantBorderColor $pooTinta
+  ParticipantBorderThickness 2
+  ParticipantFontName $pooCodigo
+  ParticipantFontStyle bold
+  LifeLineBorderColor $pooTinta
+  LifeLineBackgroundColor $pooMarfil
+  LifeLineBorderThickness 2
+  ArrowColor $pooTinta
+  ArrowThickness 2
+  MessageAlign center
+}
+skinparam state {
+  BackgroundColor $pooMarfil
+  BorderColor $pooTinta
+  BorderThickness 2
+  FontName $pooCodigo
+  FontStyle bold
+  AttributeFontName $pooCodigo
+  StartColor $pooTinta
+  EndColor $pooTinta
+}
+skinparam activity {
+  BackgroundColor $pooMarfil
+  BorderColor $pooTinta
+  BorderThickness 2
+  DiamondBackgroundColor $pooAmarillo
+  DiamondBorderColor $pooTinta
+  StartColor $pooTinta
+  EndColor $pooTinta
+}

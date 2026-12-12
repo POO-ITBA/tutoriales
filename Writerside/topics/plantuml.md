@@ -260,16 +260,20 @@ consultar
 
 ## Estilos de PlantUML
 
-Puede **personalizar** el estilo de los diagramas eligiendo un **Theme** con la sintaxis 
-<code>!theme</code>. 
+Los ejemplos anteriores usan el estilo predeterminado de PlantUML.
+Con el **tema de POO**, la clase <code>Date</code> se ve así.
 
-Por ejemplo usando 
-<code>!theme cyborg</code> se obtiene el siguiente diagrama:
+<code-block lang="PlantUML" src="Date-POO.puml"></code-block>
 
-<code-block lang="plantuml">
+<p>Descargue <resource src="puml-theme-poo.puml">puml-theme-poo.puml</resource> y guárdelo en la misma carpeta que <code>Date.puml</code>.</p>
+
+En <code>Date.puml</code>, agregue <code>!theme poo from .</code> justo después de <code>@startuml</code>.
+El punto indica que PlantUML debe buscar el tema en esa carpeta.
+
+<code-block lang="plain text">
     <![CDATA[
         @startuml
-        !theme cyborg
+        !theme poo from .
         class Date {
             - int day
             - int month
@@ -279,18 +283,10 @@ Por ejemplo usando
     ]]>
 </code-block>
 
-<code-block lang="plain text" collapsible="true">
-    <![CDATA[
-        @startuml
-        !theme cyborg
-        class Date {
-            - int day
-            - int month
-            - int year
-        }
-        @enduml
-    ]]>
-</code-block>
+Si utiliza el **editor web**, copie el siguiente ejemplo completo. Incluye el estilo de POO
+y se puede ejecutar sin descargar el archivo del tema.
 
-Puede consultar el **catálogo de temas disponibles** en 
-<a href="https://the-lum.github.io/puml-themes-gallery/">puml-themes-gallery</a>
+<code-block lang="plain text" src="Date-POO.puml" collapsible="true"></code-block>
+
+Puede consultar otros temas en el
+<a href="https://the-lum.github.io/puml-themes-gallery/">catálogo de temas de PlantUML</a>.

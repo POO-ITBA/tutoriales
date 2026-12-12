@@ -1,0 +1,32 @@
+@startuml
+' POO · ITBA
+skinparam backgroundColor transparent
+skinparam shadowing false
+skinparam roundCorner 6
+skinparam defaultFontName Quattrocento Sans
+skinparam defaultFontColor #171512
+skinparam arrowColor #171512
+skinparam arrowFontColor #171512
+skinparam arrowThickness 2
+skinparam noteBackgroundColor #FFFAEB
+skinparam noteBorderColor #F6921D
+skinparam noteBorderThickness 2
+skinparam arrowFontName Quattrocento Sans
+skinparam class {
+  BackgroundColor #FFFFFF
+  HeaderBackgroundColor #FFCD00
+  BorderColor #171512
+  BorderThickness 2
+  FontName JetBrains Mono
+  FontStyle bold
+  AttributeFontName JetBrains Mono
+  StereotypeFontName JetBrains Mono
+  StereotypeFontStyle bold
+}
+hide stereotype
+class Date {
+    - int day
+    - int month
+    - int year
+}
+@enduml
