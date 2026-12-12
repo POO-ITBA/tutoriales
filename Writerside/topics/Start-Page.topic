@@ -7,9 +7,7 @@
 
     <section-starting-page>
         <title>Tutoriales</title>
-        <description>
-            Bienvenido al sitio de tutoriales para la materia 72.33 Programación Orientada a Objetos.
-        </description>
+        <description>Programación Orientada a Objetos</description>
 
         <spotlight>
             <a href="intellij.md" type="idea"
