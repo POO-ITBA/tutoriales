@@ -133,7 +133,7 @@ body {
 }
 
 /* Tapa */
-body[data-template="section-page"] .app__article {
+.app__article:has(> .section-starting-page-content) {
   padding-top: 0;
 }
 
